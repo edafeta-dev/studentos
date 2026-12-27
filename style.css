@@ -126,7 +126,7 @@ body {
 
     .main {
         margin-left: 0;
-        width: 100px;
+        width: 100%;
         padding: 15px;
     }
 
@@ -174,4 +174,3 @@ body {
     button:hover {
         background: #1d4ed8;
     }
-}
