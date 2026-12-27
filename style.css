@@ -120,31 +120,26 @@ body {
 }
 
 @media (max-width: 768px) {
+    body{
+        display: block;
+    }
+
     .sidebar {
-        display: none !important;
+        position: static;
+        width: auto;
+        height: auto;
     }
 
     .main {
-        margin-left: 0 !important;
-        width: 100% !important;
-        padding: 15px;
+        margin-left: 0;
+        width: auto;
+        padding: 16px;
     }
 
-    .cards {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .row {
-        grid-template-columns: 1fr;
-    }
     .topbar {
         flex-direction: column;
         align-items: flex-start;
-        gap: 15px;
-    }
-
-    .topbar input {
-        width: 100%;
+        gap: 12px;
     }
 }
     .progress {
